@@ -1,6 +1,6 @@
 # Zander Fasulkey | Hyrox & Endurance Coaching
 
-Coaching website for Zander Fasulkey, a Hyrox World qualifier and IRONMAN finisher based in Pittsburgh, PA. Live at [https://zanderfasulkey.github.io](https://iambendu.github.io/zanderfasulkey.github.io/)
+Coaching website for Zander Fasulkey, a Hyrox World qualifier and IRONMAN finisher based in Pittsburgh, PA. Live at [[https://zanderfasulkey.github.io](https://iambendu.github.io/zander-fasulkey-training/)]
 
 Built with plain HTML/CSS/JavaScript and hosted on GitHub Pages.
 
