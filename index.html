@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zander Fasulkey | Hyrox &amp; Endurance Coaching in Pittsburgh</title>
-<meta name="description" content="Hyrox and endurance coaching from Zander Fasulkey, a Hyrox World qualifier and IRONMAN finisher based in Pittsburgh.">
+<meta name="description" content="Hyrox and endurance coaching from Zander Fasulkey, a HYROX World Championship qualifier and IRONMAN finisher based in Pittsburgh.">
 <meta name="theme-color" content="#0a0f1a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,38 +56,31 @@
   .hero h1 em{font-style:normal;color:var(--accent)}
   .hero p.lead{margin-bottom:30px;font-size:1.12rem}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px}
-  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-  .badge{font-size:.82rem;font-weight:500;padding:7px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
-  .badge b{color:var(--text);font-weight:600}
 
   /* photo slots */
   .photo{position:relative;border-radius:var(--radius);overflow:hidden;background:
     repeating-linear-gradient(45deg,var(--surface),var(--surface) 14px,var(--surface2) 14px,var(--surface2) 28px);
     border:1px dashed #33466b;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:.82rem;padding:16px}
-  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
   .photo .ph{position:relative;z-index:0}
   .photo .ph b{display:block;color:var(--text);margin-bottom:4px}
   .photo code{font-size:.78rem;color:var(--accent)}
   .hero .photo{aspect-ratio:4/5}
 
-  /* stats */
-  .stats{border-block:1px solid var(--line);background:var(--surface);padding:34px 0}
-  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
-  .stat .num{font-family:"Barlow Condensed";font-weight:800;font-size:2.4rem;color:var(--accent);line-height:1}
-  .stat .lbl{font-size:.85rem;color:var(--muted);margin-top:6px}
+  /* credentials ribbon */
+  .stats{border-block:1px solid var(--line);background:var(--surface);padding:42px 0}
+  .cred{display:flex;align-items:center;justify-content:center;gap:56px;text-align:center}
+  .cred-main{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.02}
+  .cred-sub{margin-top:10px;display:flex;justify-content:center;align-items:center;gap:14px;font-family:"Barlow Condensed";font-weight:700;font-size:1.5rem;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+  .cred-sub .dot{width:6px;height:6px;border-radius:50%;background:var(--line)}
+  .cred-div{width:1px;align-self:stretch;background:var(--line)}
 
   /* programs */
-  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 28px}
-  .chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font-family:inherit;font-size:.9rem;font-weight:500;cursor:pointer;transition:all .15s}
-  .chip:hover{color:var(--text);border-color:var(--muted)}
-  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+  .cards{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
   .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,transform .2s}
   .card:hover{border-color:#34496f;transform:translateY(-3px)}
-  .card.hide{display:none}
   .card.pick{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-  .tags{display:flex;flex-wrap:wrap;gap:6px}
-  .tag{font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:#ff9a6e}
+  .meta{font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
   .card h3{font-size:1.9rem;font-weight:700}
   .card p{color:var(--muted);font-size:.95rem}
   .card details{border-top:1px solid var(--line);padding-top:12px}
@@ -160,10 +153,12 @@
 
   @media (max-width:860px){
     section{padding:70px 0}
+    .hero{padding:118px 0 60px}
     .hero-grid,.about-grid{grid-template-columns:1fr}
-    .hero .photo{aspect-ratio:16/11;order:-1}
-    .about-grid .photo{aspect-ratio:16/11}
-    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .hero .photo{aspect-ratio:4/5;max-height:78vh}
+    .about-grid .photo{aspect-ratio:1/1}
+    .cred{flex-direction:column;gap:26px}
+    .cred-div{width:60%;height:1px;align-self:center}
     .menu-btn{display:block}
     nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px 18px}
     nav ul.open{display:flex}
@@ -198,14 +193,10 @@
     <div>
       <p class="eyebrow">Hyrox &amp; endurance coaching · Pittsburgh, PA</p>
       <h1>Build the engine.<br><em>Own race day.</em></h1>
-      <p class="lead">Coaching from a Hyrox World qualifier and IRONMAN finisher. Whether you're chasing your first Hyrox or a new personal best, you get a plan built around your goals and your schedule.</p>
+      <p class="lead">Coaching from a HYROX World Championship qualifier and IRONMAN finisher. Whether you're chasing your first Hyrox or a new personal best, you get a plan built around your goals and your schedule.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://ig.me/m/zanderfasulkey" target="_blank" rel="noopener">Book via Instagram DM</a>
         <a class="btn btn-ghost" href="#programs">See programs</a>
-      </div>
-      <div class="badges">
-        <span class="badge"><b>Hyrox World qualifier</b> · 2026 &amp; 2027</span>
-        <span class="badge"><b>IRONMAN</b> finisher</span>
       </div>
     </div>
     <!-- PHOTO SLOT: assets/hero.jpg (portrait, ~4:5, e.g. racing or training shot) -->
@@ -216,13 +207,18 @@
   </div>
 </section>
 
-<!-- STATS -->
+<!-- CREDENTIALS -->
 <div class="stats">
-  <div class="wrap stats-grid">
-    <div class="stat rv"><div class="num">2×</div><div class="lbl">Hyrox World qualifier (2026, 2027)</div></div>
-    <div class="stat rv"><div class="num">IRONMAN</div><div class="lbl">Finisher</div></div>
-    <div class="stat rv"><div class="num">Hyrox</div><div class="lbl">+ endurance focus</div></div>
-    <div class="stat rv"><div class="num">PGH</div><div class="lbl">In person &amp; online</div></div>
+  <div class="wrap cred">
+    <div class="rv">
+      <div class="cred-main">HYROX World Championship Qualifier</div>
+      <div class="cred-sub"><span>2026</span><span class="dot"></span><span>2027</span></div>
+    </div>
+    <div class="cred-div"></div>
+    <div class="rv">
+      <div class="cred-main">IRONMAN</div>
+      <div class="cred-sub">Finisher</div>
+    </div>
   </div>
 </div>
 
@@ -233,18 +229,10 @@
     <h2>Pick how you want to train</h2>
     <p class="lead">Every option is a starting point. DM to talk through what fits you and to get the details.</p>
 
-    <div class="filters" role="group" aria-label="Filter programs">
-      <button class="chip on" data-f="all">All</button>
-      <button class="chip" data-f="hyrox">Hyrox</button>
-      <button class="chip" data-f="endurance">Endurance</button>
-      <button class="chip" data-f="inperson">In person</button>
-      <button class="chip" data-f="online">Online</button>
-    </div>
-
     <div class="cards">
       <!-- EDIT each card: name, description, bullets -->
       <article class="card rv" id="p-hyrox" data-tags="hyrox online inperson">
-        <div class="tags"><span class="tag">Hyrox</span><span class="tag">Online or in person</span></div>
+        <p class="meta">Hyrox · Online or in person</p>
         <h3>Hyrox Race Prep</h3>
         <p>A structured build toward your race: running fitness, station strength and race-pace practice, so nothing on the day is a surprise.</p>
         <details>
@@ -260,7 +248,7 @@
       </article>
 
       <article class="card rv" id="p-endurance" data-tags="endurance online">
-        <div class="tags"><span class="tag">Endurance</span><span class="tag">Online</span></div>
+        <p class="meta">Endurance · Online</p>
         <h3>Endurance &amp; IRONMAN Coaching</h3>
         <p>Build aerobic base and durability for long events, from first big race to a full IRONMAN, with training that fits real life.</p>
         <details>
@@ -276,7 +264,7 @@
       </article>
 
       <article class="card rv" id="p-inperson" data-tags="inperson hyrox endurance">
-        <div class="tags"><span class="tag">In person</span><span class="tag">Pittsburgh</span></div>
+        <p class="meta">In person · Pittsburgh</p>
         <h3>1-on-1 Training</h3>
         <p>Hands-on sessions in Pittsburgh with real-time coaching on form, intensity and Hyrox-style workouts.</p>
         <details>
@@ -292,7 +280,7 @@
       </article>
 
       <article class="card rv" id="p-online" data-tags="online hyrox endurance">
-        <div class="tags"><span class="tag">Online</span><span class="tag">Anywhere</span></div>
+        <p class="meta">Online · Anywhere</p>
         <h3>Online Coaching</h3>
         <p>A custom plan delivered remotely with regular feedback. Train from any gym or from home, wherever you live.</p>
         <details>
@@ -307,7 +295,7 @@
       </article>
 
       <article class="card rv" id="p-community" data-tags="online hyrox endurance">
-        <div class="tags"><span class="tag">Free</span><span class="tag">Community</span></div>
+        <p class="meta">Free · Community</p>
         <h3>Open Workout Group</h3>
         <p>Join the open discussion board where workouts get shared. A good way to start training with others and see how things run.</p>
         <details>
@@ -346,10 +334,10 @@
       <p class="eyebrow">About</p>
       <h2>Coach who's raced it</h2>
       <!-- EDIT: replace with Zander's own words -->
-      <p>I'm Zander, a Pittsburgh-based athlete and coach focused on Hyrox and endurance training. I've qualified for the Hyrox World Championships and finished an IRONMAN, so I know what it takes to prepare for both the short, hard race and the long grind.</p>
+      <p>I'm Zander, a Pittsburgh-based athlete and coach focused on Hyrox and endurance training. I've qualified for the HYROX World Championships and finished an IRONMAN, so I know what it takes to prepare for both the short, hard race and the long grind.</p>
       <p>My coaching is practical: clear plans, honest feedback, and training that fits your life.</p>
       <ul>
-        <li>Hyrox World qualifier, 2026 and 2027 seasons</li>
+        <li>HYROX World Championship qualifier, 2026 and 2027 seasons</li>
         <li>IRONMAN finisher</li>
         <li>Based in Pittsburgh, coaching in person and online</li>
       </ul>
@@ -461,18 +449,7 @@
   var fb = document.getElementById('floatBook');
   window.addEventListener('scroll', function(){ fb.classList.toggle('show', window.scrollY > 600); }, {passive:true});
 
-  // program filters
-  var chips = document.querySelectorAll('.chip'), cards = document.querySelectorAll('.card');
-  chips.forEach(function(c){
-    c.addEventListener('click', function(){
-      chips.forEach(function(x){ x.classList.remove('on'); });
-      c.classList.add('on');
-      var f = c.dataset.f;
-      cards.forEach(function(card){
-        card.classList.toggle('hide', f !== 'all' && card.dataset.tags.split(' ').indexOf(f) === -1);
-      });
-    });
-  });
+  var cards = document.querySelectorAll('.card');
 
   // quiz
   var steps = [
@@ -517,7 +494,6 @@
       '<button class="restart" id="redo">Start over</button></div>';
     document.getElementById('redo').addEventListener('click', function(){ ans = {}; i = 0; show(); });
     document.getElementById('seeIt').addEventListener('click', function(){
-      document.querySelector('.chip[data-f="all"]').click();
       cards.forEach(function(c){ c.classList.remove('pick'); });
       var t = document.getElementById('p-' + primary); if(t) t.classList.add('pick');
     });
