@@ -90,7 +90,10 @@
   details[open]>summary::after{content:"–"}
   .card ul{margin:12px 0 0 18px;color:var(--muted);font-size:.92rem}
   .card li{margin-bottom:4px}
-  .card .btn{margin-top:auto;justify-content:center}
+  .free{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:clamp(28px,5vw,48px);border-radius:24px;border:1px solid var(--accent);background:linear-gradient(135deg,var(--accent-soft),var(--surface) 70%)}
+  .free h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:10px}
+  .free .eyebrow{margin-bottom:10px}
+  .free .btn{flex-shrink:0}
 
   /* quiz */
   .quiz{background:linear-gradient(160deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,52px);max-width:760px;margin:40px auto 0}
@@ -157,6 +160,7 @@
     .hero-grid,.about-grid{grid-template-columns:1fr}
     .hero .photo{aspect-ratio:4/5;max-height:78vh}
     .about-grid .photo{aspect-ratio:1/1}
+    .free{flex-direction:column;align-items:flex-start}
     .cred{flex-direction:column;gap:26px}
     .cred-div{width:60%;height:1px;align-self:center}
     .menu-btn{display:block}
@@ -244,7 +248,6 @@
             <li>Check-ins and adjustments as you go</li>
           </ul>
         </details>
-        <a class="btn btn-ghost" href="https://ig.me/m/zanderfasulkey" target="_blank" rel="noopener">DM to ask about this</a>
       </article>
 
       <article class="card rv" id="p-endurance" data-tags="endurance online">
@@ -260,7 +263,6 @@
             <li>Regular check-ins</li>
           </ul>
         </details>
-        <a class="btn btn-ghost" href="https://ig.me/m/zanderfasulkey" target="_blank" rel="noopener">DM to ask about this</a>
       </article>
 
       <article class="card rv" id="p-inperson" data-tags="inperson hyrox endurance">
@@ -276,7 +278,6 @@
             <li>Location and scheduling arranged by DM</li>
           </ul>
         </details>
-        <a class="btn btn-ghost" href="https://ig.me/m/zanderfasulkey" target="_blank" rel="noopener">DM to ask about this</a>
       </article>
 
       <article class="card rv" id="p-online" data-tags="online hyrox endurance">
@@ -291,23 +292,22 @@
             <li>Direct line to ask questions</li>
           </ul>
         </details>
-        <a class="btn btn-ghost" href="https://ig.me/m/zanderfasulkey" target="_blank" rel="noopener">DM to ask about this</a>
       </article>
 
-      <article class="card rv" id="p-community" data-tags="online hyrox endurance">
-        <p class="meta">Free · Community</p>
-        <h3>Open Workout Group</h3>
-        <p>Join the open discussion board where workouts get shared. A good way to start training with others and see how things run.</p>
-        <details>
-          <summary>What you get</summary>
-          <ul>
-            <li>Shared workouts and discussion</li>
-            <li>A community to train alongside</li>
-            <li>No commitment</li>
-          </ul>
-        </details>
-        <a class="btn btn-primary" href="https://web.groupme.com/join_group/116666015/TVLb2CSz" target="_blank" rel="noopener">Join the GroupMe</a>
-      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FREE COMMUNITY -->
+<section id="community" style="padding:0 0 96px">
+  <div class="wrap">
+    <div class="free rv">
+      <div>
+        <p class="eyebrow">Free · No commitment</p>
+        <h2>Train with the community</h2>
+        <p class="lead">Join the open workout group on GroupMe. Workouts get shared, questions get answered, and it's a low-pressure way to start training with others.</p>
+      </div>
+      <a class="btn btn-primary" href="https://web.groupme.com/join_group/116666015/TVLb2CSz" target="_blank" rel="noopener">Join the GroupMe</a>
     </div>
   </div>
 </section>
@@ -341,7 +341,6 @@
         <li>IRONMAN finisher</li>
         <li>Based in Pittsburgh, coaching in person and online</li>
       </ul>
-      <a class="btn btn-primary" href="https://www.instagram.com/zanderfasulkey/" target="_blank" rel="noopener">Follow on Instagram</a>
     </div>
   </div>
 </section>
